@@ -11,7 +11,10 @@ export default function Home() {
         <Link className={styles.wordmark} href="/" aria-label="Bellous 홈">
           bellous<span aria-hidden="true">.</span>
         </Link>
-        <a className={styles.headerLink} href="#possibilities">Bellous 알아보기</a>
+        <nav className={styles.headerActions} aria-label="계정 메뉴">
+          <Link className={styles.headerLink} href="/login">로그인</Link>
+          <Link className={styles.headerLink} href="/signup">회원가입</Link>
+        </nav>
       </header>
       <main id="main-content">
         <section className={styles.hero} aria-labelledby="hero-heading">
@@ -22,8 +25,8 @@ export default function Home() {
               좋아하는 옷 한 벌이 새로운 조합이 되도록.<br />
               Bellous와 함께 옷장 속 가능성을 발견하세요.
             </p>
-            <a className={styles.primaryLink} href="#possibilities">네 가지 코디 방법 살펴보기</a>
-            <p className={styles.comingSoon}>지금은 준비 중이에요. 곧 나만의 옷장으로 만나요.</p>
+            <Link className={styles.primaryLink} href="/signup">Bellous 시작하기</Link>
+            <p className={styles.comingSoon}>계정을 만들고 내 프로필을 설정해 보세요.</p>
           </div>
           <div className={styles.wardrobe} role="img" aria-label="니트, 팬츠, 스니커즈를 조합한 스타일링 예시 일러스트">
             <div className={styles.wardrobeHeading}>

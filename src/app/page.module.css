@@ -5,6 +5,7 @@
 .wordmark { font-size: 2rem; font-weight: 800; letter-spacing: -.12rem; line-height: 1; text-decoration: none; }
 .wordmark span { color: #52753f; }
 .headerLink { font-size: .875rem; font-weight: 600; text-underline-offset: .3rem; }
+.headerActions { display: flex; align-items: center; gap: 1.25rem; }
 .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 4rem; align-items: center; padding: 5.75rem 0 6rem; }
 .eyebrow { margin: 0 0 1.5rem; font-size: .75rem; font-weight: 700; letter-spacing: .12em; color: var(--accent); }
 .hero h1 { margin: 0; font-size: clamp(2.25rem, 3.7vw, 3.5rem); line-height: 1.35; letter-spacing: -.065em; }

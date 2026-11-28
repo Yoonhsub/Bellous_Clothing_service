@@ -13,12 +13,17 @@
     "start": "next start",
     "lint": "eslint . --max-warnings 0",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "pnpm typecheck && pnpm lint && pnpm build"
+    "test": "node --test tests/*.test.cjs",
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build",
+    "supabase:check": "node --env-file-if-exists=.env.local scripts/check-supabase.mjs"
   },
   "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "sharp": "0.35.5"
   },
   "devDependencies": {
     "@types/node": "^24",

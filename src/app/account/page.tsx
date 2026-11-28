@@ -37,7 +37,7 @@ export default async function AccountPage() {
             </div>
           ) : <ProfileForm displayName={profile.display_name} />}
         </section>
-        <p className={styles.accountNote}>나만의 옷장과 코디 기능을 준비하고 있어요. 곧 내 옷으로 새로운 조합을 만나 보세요.</p>
+        <p className={styles.accountNote}>자주 입는 옷부터 하나씩 모아 보세요. <Link href="/wardrobe">내 옷장으로 이동 →</Link></p>
       </main>
       <footer className={styles.footer}>bellous. 함께라서 더 멋진 우리.</footer>
     </div>

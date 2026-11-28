@@ -42,7 +42,7 @@ function loadTs(relativePath, mocks = {}, env = {}) {
     const context = vm.createContext({
       module: loadedModule, exports: loadedModule.exports, require: mockRequire,
       process: { env: { ...env } },
-      URL, URLSearchParams, Headers, FormData, TextEncoder, TextDecoder, Error,
+      URL, URLSearchParams, Headers, FormData, TextEncoder, TextDecoder, Error, File, Blob, Buffer, Uint8Array, ArrayBuffer,
     });
     new vm.Script(compiled, { filename: fullPath }).runInContext(context);
     return loadedModule.exports;

@@ -1,0 +1,52 @@
+name: 기능 개발
+description: MVP 기능 또는 개발 환경 작업을 정의합니다.
+title: "[M0] 작업 제목"
+body:
+  - type: dropdown
+    id: milestone
+    attributes:
+      label: 개발 단계
+      options:
+        - M0 · 개발 기반
+        - M1 · 첫 코디 완성
+        - M2 · 네 기능 완성
+        - M3 · 베타 출시
+        - 후속 버전
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 목적
+      description: 사용자의 어떤 문제를 해결하는지 설명합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      description: 이번 작업에 포함할 기능과 필요한 변경을 적습니다.
+      placeholder: "- 구현할 기능"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 기준
+      description: 동작을 확인할 수 있는 조건을 체크리스트로 작성합니다.
+      placeholder: "- [ ] 입력부터 결과까지 정상 동작한다."
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: 선행 이슈
+      description: 먼저 완료해야 할 이슈의 번호나 링크를 적습니다. 없으면 '없음'으로 작성합니다.
+      placeholder: "#이슈번호"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 검증 방법
+      description: 필요한 사용자 흐름, 권한, 오류 상황과 검사 방법을 적습니다.

@@ -1,0 +1,41 @@
+name: 버그 신고
+description: 재현 가능한 오류나 기대와 다른 동작을 기록합니다.
+title: "[Bug] 문제 요약"
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 문제
+      description: 어떤 상황에서 무엇이 잘못되는지 설명합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      placeholder: |
+        1. 접속한 화면
+        2. 입력 또는 선택한 내용
+        3. 실행한 동작
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 결과
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 결과
+      description: 오류 문구 또는 화면을 첨부할 수 있습니다. API 키와 개인정보는 제외하세요.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 실행 환경
+      placeholder: "Windows / Chrome, iPhone / Safari 등"
+    validations:
+      required: true
